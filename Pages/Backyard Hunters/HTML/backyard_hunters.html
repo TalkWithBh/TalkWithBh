@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns="http://www.w3.org/1999/html">
 <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,9 +12,11 @@
     <link rel="stylesheet" href="/Universal/Styles/universal_styles.CSS" />
     <link rel="stylesheet" href="/Pages/Backyard%20Hunters/Styles/backyard_hunters.CSS" />
 
+    <script src="/Pages/Backyard%20Hunters/JavaScript/backyard_hunters.js"></script>
+
     <title>TalkWithBh - Backyard Hunters</title>
 </head>
-<body>
+<body onload="hideKillStatistic()">
 
 <div class="grid-container">
 
@@ -53,20 +55,104 @@
 
         <!-- About Me - Contents -->
         <div class="BACKYARDHUNTERS_content_box">
-            <div class="BACKYARDHUNTERS_content">
-                <ul class="BACKYARDHUNTERS_discription_box">
-                    <li class="BACKYARDHUNTERS_body">
-                        <div class="BACKYARDHUNTERS_body_text">
-                            <p class="BACKYARDHUNTERS_discription">Oops... I don't think this page is ready yet.</p>
-                        </div>
-                    </li>
-                    <li class="BACKYARDHUNTERS_image_content">
-                        <div class="BACKYARDHUNTERS_image">
-                            <img class="BACKYARDHUNTERS_image_emoji" src="/Pages/Assets/Media/Emojis/emote6.webp">
-                        </div>
-                    </li>
-                </ul>
+
+            <div class="BACKYARDHUNTERS_outline">
+                <p class="BACKYARDHUNTERS_discription">Backyard Hunters is a Hardcore Minecraft Event, where players are assigned a target they must hunt down and kill. If they are successful the receive rewards and a new target and the cycle continues.</p>
             </div>
+            <div class="BACKYARDHUNTERS_outline">
+            <p class="BACKYARDHUNTERS_discription">Players need to get gear, make teams, and keep their head on a swivel to try and be the last player standing...</p>
+            </div>
+
+            <div class="BACKYARDHUNTERS_event_information">
+                <div class="BACKYARDHUNTERS_game_outline">
+                    <ul class="BACKYARDHUNTERS_discription_box">
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <div class="BACKYARDHUNTERS_body_text">
+                                <p class="BACKYARDHUNTERS_game_discription">The game begins with players needing to get resources and create teams.</p>
+                            </div>
+                        </li>
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <img class="BACKYARDHUNTERS_game_image_icon" src="/Pages/About%20Me/Media/ABOUTME_main_poster.png">
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="BACKYARDHUNTERS_game_outline">
+                    <ul class="BACKYARDHUNTERS_discription_box">
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <img class="BACKYARDHUNTERS_game_image_icon_invert" src="/Pages/About%20Me/Media/ABOUTME_main_poster.png">
+                        </li>
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <div class="BACKYARDHUNTERS_body_text">
+                                <p class="BACKYARDHUNTERS_game_discription">After 15 minutes, players will receive their targets.</p>
+                                <p class="BACKYARDHUNTERS_game_discription">They will need to hunt and kill their targets to earn rewards.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="BACKYARDHUNTERS_game_outline">
+                    <ul class="BACKYARDHUNTERS_discription_box">
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <div class="BACKYARDHUNTERS_body_text">
+                                <p class="BACKYARDHUNTERS_game_discription">After 1 hour blood phase begins, where players can no longer team with others, and the event reaches its endgame.</p>
+                            </div>
+                        </li>
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <img class="BACKYARDHUNTERS_game_image_icon" src="/Pages/About%20Me/Media/ABOUTME_main_poster.png">
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="BACKYARDHUNTERS_game_outline">
+                    <ul class="BACKYARDHUNTERS_discription_box">
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <img class="BACKYARDHUNTERS_game_image_icon_invert" src="/Pages/About%20Me/Media/ABOUTME_main_poster.png">
+                        </li>
+                        <li class="BACKYARDHUNTERS_game_information_body">
+                            <div class="BACKYARDHUNTERS_body_text">
+                                <p class="BACKYARDHUNTERS_game_discription">The winner is the last player standing.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="BACKYARDHUNTERS_stats">
+
+                <div class="BACKYARDHUNTERS_statistic_button">
+                    <ol class="BACKYARDHUNTERS_button_list">
+                        <li>
+                            <button onclick="hideKillStatistic()" class="BACKYARDHUNTERS_button" id="winners">Winners</button>
+                        </li>
+                        <li>
+                            <button class="BACKYARDHUNTERS_button" id="kills">Statistics</button>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="BACKYARDHUNTERS_winners">
+                    <ol>
+                        <li class="BACKYARDHUNTERS_winners_list">
+                            <div class="BACKYARDHUNTERS_player_information">
+                                <img src="https://api.mcheads.org/head/bh__/256" class="BACKYARDHUNTERS_playerhead">
+                                TalkWithBh
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="BACKYARDHUNTERS_statistics" id="BACKYARDHUNTERS_statistics">
+                    <ol>
+                        <li class="BACKYARDHUNTERS_winners_list">
+                            <div class="BACKYARDHUNTERS_player_information">
+                                hello everyone
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
         </div>
     </div>
 

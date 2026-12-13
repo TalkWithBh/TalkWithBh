@@ -16,22 +16,41 @@ html {
 
 /* ---------- Main Content ---------- */
 
+
+* {
+    outline: 1px solid red !important;
+}
+*
+
 .BACKYARDHUNTERS_contents {
 
 }
 
 .BACKYARDHUNTERS_content_box {
     margin-top: 0rem;
-    height: 50rem;
+    height: 180rem;
     background-color: #3d0008ff;
 }
 
 .BACKYARDHUNTERS_content {
+    transform: translateY(25rem);
+
+    display: block;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---------- Outline ---------- */
+
+.BACKYARDHUNTERS_outline {
     transform: translateY(10rem);
 
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 80%;
+    margin-left: 10%;
+    gap: 2rem;
 }
 
 /* ---------- Main Discription ---------- */
@@ -39,11 +58,8 @@ html {
 .BACKYARDHUNTERS_discription_box {
     display: flex;
     align-items: center;
-    justify-content: center;
-    width: 90%;
-    gap: 2rem;
-
     list-style: none;
+    padding-left: 0;
 }
 
 .BACKYARDHUNTERS_body {
@@ -56,10 +72,6 @@ html {
 
 .BACKYARDHUNTERS_discription {
     display: flex;
-
-    text-align: center;
-    align-items: center;
-    justify-content: center;
 
     color: #fff5f8;
     font-weight: bolder;
@@ -77,4 +89,120 @@ html {
 
 .BACKYARDHUNTERS_image_emoji {
     width: 20em;
+}
+
+/* ---------- Game Outline ---------- */
+
+.BACKYARDHUNTERS_game_information_body {
+    width: 200%;
+    justify-items: center;
+}
+
+.BACKYARDHUNTERS_event_information {
+    margin-bottom: 70%;
+}
+
+.BACKYARDHUNTERS_game_outline {
+    transform: translateY(25rem);
+}
+
+.BACKYARDHUNTERS_discription_box {
+}
+
+.BACKYARDHUNTERS_body_text {
+    width: 70%;
+    max-width: 50%;
+}
+
+.BACKYARDHUNTERS_body_text_inverted {
+    width: 70%;
+    max-width: 50%;
+}
+
+.BACKYARDHUNTERS_game_discription {
+    text-align: center;
+
+    color: #fff5f8;
+    font-weight: bolder;
+    font-size: 1.2rem;
+}
+
+.BACKYARDHUNTERS_game_image {
+
+}
+
+.BACKYARDHUNTERS_game_image_content {
+    background-color: red;
+    align-content: center;
+}
+
+.BACKYARDHUNTERS_game_image_inverted {
+}
+
+.BACKYARDHUNTERS_game_image_icon {
+    max-width: 90%;
+    padding-right: 10%;
+    border-radius: 2%;
+}
+
+.BACKYARDHUNTERS_game_image_icon_invert {
+    max-width: 90%;
+    padding-left: 10%;
+    border-radius: 2%;
+}
+
+/* ---------- Previous Winners ---------- */
+.BACKYARDHUNTERS_stats {
+    background-color: #5c3131;
+    margin-top: 20%;
+    margin-bottom: 20%;
+    height: 50%;
+}
+
+.BACKYARDHUNTERS_statistic_button {
+    transform: translateY(-200%);
+}
+
+.BACKYARDHUNTERS_button_list{
+    display: flex;
+    gap: 45%;
+    justify-content: center;
+
+
+    list-style: none;
+}
+
+.BACKYARDHUNTERS_button {
+    scale: 400%;
+    color: white;
+    background-color: #5c3131;
+    border: none;
+    font-size: 0.2em;
+    font-weight: bolder;
+    font-family: "Lexend Deca", sans-serif;
+    display: inline-block;
+
+    width: 5rem;
+    transform: translateX(-20%);
+    border-radius: 1%;
+
+}
+
+.BACKYARDHUNTERS_winners{
+}
+
+.BACKYARDHUNTERS_winners_list {
+    list-style: none;
+}
+
+.BACKYARDHUNTERS_player_information {
+    display: inline-flex;
+}
+
+.BACKYARDHUNTERS_playerhead {
+    scale: 50%;
+}
+
+.BACKYARDHUNTERS_statistics {
+    align-content: center;
 }
